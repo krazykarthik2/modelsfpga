@@ -1,0 +1,19 @@
+{
+  "skills": {
+    "fast-anything": {
+      "commit": "c0b520ef58103b157b4e2b0e933baf596750b981",
+      "computedHash": "1ae14401e6f6e1f14ee60c77e3e78af588b4b373e7114b2b4da14b40f5d14b51",
+      "skillPath": "skills/fast-anything/SKILL.md",
+      "source": "EL4CTEO/fast-anything",
+      "sourceType": "github"
+    },
+    "fpga": {
+      "commit": "7682ca77710e0971eab4e0ae5dddfa281aea0ba5",
+      "computedHash": "4c22afd87d182126315a861eb784912a4984139aba951234f14e090f67d159aa",
+      "skillPath": "fpga/SKILL.md",
+      "source": "Mindrally/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

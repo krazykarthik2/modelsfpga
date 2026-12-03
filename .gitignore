@@ -1,0 +1,9 @@
+.venv/
+.tools/
+__pycache__/
+*.pyc
+*.vvp
+*.hex
+*.bin
+output/*.wav
+!output/.gitkeep

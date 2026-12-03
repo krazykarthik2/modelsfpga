@@ -1,0 +1,1985 @@
+{
+  "sample_rate": 24000,
+  "layers": [
+    {
+      "name": "bert.encoder.embedding_hidden_mapping_in",
+      "type": "Linear",
+      "shape": [
+        768,
+        128
+      ],
+      "scale": 0.003748037918346135,
+      "offset": 0,
+      "nbytes": 98304
+    },
+    {
+      "name": "bert.encoder.albert_layer_groups.0.albert_layers.0.attention.query",
+      "type": "Linear",
+      "shape": [
+        768,
+        768
+      ],
+      "scale": 0.002811325112665732,
+      "offset": 98304,
+      "nbytes": 589824
+    },
+    {
+      "name": "bert.encoder.albert_layer_groups.0.albert_layers.0.attention.key",
+      "type": "Linear",
+      "shape": [
+        768,
+        768
+      ],
+      "scale": 0.011541969194186954,
+      "offset": 688128,
+      "nbytes": 589824
+    },
+    {
+      "name": "bert.encoder.albert_layer_groups.0.albert_layers.0.attention.value",
+      "type": "Linear",
+      "shape": [
+        768,
+        768
+      ],
+      "scale": 0.002537804560398492,
+      "offset": 1277952,
+      "nbytes": 589824
+    },
+    {
+      "name": "bert.encoder.albert_layer_groups.0.albert_layers.0.attention.dense",
+      "type": "Linear",
+      "shape": [
+        768,
+        768
+      ],
+      "scale": 0.017640658250943884,
+      "offset": 1867776,
+      "nbytes": 589824
+    },
+    {
+      "name": "bert.encoder.albert_layer_groups.0.albert_layers.0.ffn",
+      "type": "Linear",
+      "shape": [
+        2048,
+        768
+      ],
+      "scale": 0.005322696186426118,
+      "offset": 2457600,
+      "nbytes": 1572864
+    },
+    {
+      "name": "bert.encoder.albert_layer_groups.0.albert_layers.0.ffn_output",
+      "type": "Linear",
+      "shape": [
+        768,
+        2048
+      ],
+      "scale": 0.021329684520330953,
+      "offset": 4030464,
+      "nbytes": 1572864
+    },
+    {
+      "name": "bert.pooler",
+      "type": "Linear",
+      "shape": [
+        768,
+        768
+      ],
+      "scale": 0.0007210972271566316,
+      "offset": 5603328,
+      "nbytes": 589824
+    },
+    {
+      "name": "bert_encoder",
+      "type": "Linear",
+      "shape": [
+        512,
+        768
+      ],
+      "scale": 0.002611223168260469,
+      "offset": 6193152,
+      "nbytes": 393216
+    },
+    {
+      "name": "predictor.text_encoder.lstms.1.fc",
+      "type": "Linear",
+      "shape": [
+        1024,
+        128
+      ],
+      "scale": 0.0036044078549062174,
+      "offset": 6586368,
+      "nbytes": 131072
+    },
+    {
+      "name": "predictor.text_encoder.lstms.3.fc",
+      "type": "Linear",
+      "shape": [
+        1024,
+        128
+      ],
+      "scale": 0.002854163721790464,
+      "offset": 6717440,
+      "nbytes": 131072
+    },
+    {
+      "name": "predictor.text_encoder.lstms.5.fc",
+      "type": "Linear",
+      "shape": [
+        1024,
+        128
+      ],
+      "scale": 0.00297703541169955,
+      "offset": 6848512,
+      "nbytes": 131072
+    },
+    {
+      "name": "predictor.duration_proj.linear_layer",
+      "type": "Linear",
+      "shape": [
+        50,
+        512
+      ],
+      "scale": 0.04077739039743979,
+      "offset": 6979584,
+      "nbytes": 25600
+    },
+    {
+      "name": "predictor.F0.0.conv1",
+      "type": "Conv1d",
+      "shape": [
+        512,
+        512,
+        3
+      ],
+      "scale": 0.001732084460145845,
+      "offset": 7005184,
+      "nbytes": 786432
+    },
+    {
+      "name": "predictor.F0.0.conv2",
+      "type": "Conv1d",
+      "shape": [
+        512,
+        512,
+        3
+      ],
+      "scale": 0.0012144399440194677,
+      "offset": 7791616,
+      "nbytes": 786432
+    },
+    {
+      "name": "predictor.F0.0.norm1.fc",
+      "type": "Linear",
+      "shape": [
+        1024,
+        128
+      ],
+      "scale": 0.004494680663732093,
+      "offset": 8578048,
+      "nbytes": 131072
+    },
+    {
+      "name": "predictor.F0.0.norm2.fc",
+      "type": "Linear",
+      "shape": [
+        1024,
+        128
+      ],
+      "scale": 0.004301927690430889,
+      "offset": 8709120,
+      "nbytes": 131072
+    },
+    {
+      "name": "predictor.F0.1.conv1",
+      "type": "Conv1d",
+      "shape": [
+        256,
+        512,
+        3
+      ],
+      "scale": 0.001983962425096767,
+      "offset": 8840192,
+      "nbytes": 393216
+    },
+    {
+      "name": "predictor.F0.1.conv2",
+      "type": "Conv1d",
+      "shape": [
+        256,
+        256,
+        3
+      ],
+      "scale": 0.0013675260262226495,
+      "offset": 9233408,
+      "nbytes": 196608
+    },
+    {
+      "name": "predictor.F0.1.norm1.fc",
+      "type": "Linear",
+      "shape": [
+        1024,
+        128
+      ],
+      "scale": 0.004805551739189569,
+      "offset": 9430016,
+      "nbytes": 131072
+    },
+    {
+      "name": "predictor.F0.1.norm2.fc",
+      "type": "Linear",
+      "shape": [
+        512,
+        128
+      ],
+      "scale": 0.005219446861837793,
+      "offset": 9561088,
+      "nbytes": 65536
+    },
+    {
+      "name": "predictor.F0.1.conv1x1",
+      "type": "Conv1d",
+      "shape": [
+        256,
+        512,
+        1
+      ],
+      "scale": 0.002769388317123173,
+      "offset": 9626624,
+      "nbytes": 131072
+    },
+    {
+      "name": "predictor.F0.2.conv1",
+      "type": "Conv1d",
+      "shape": [
+        256,
+        256,
+        3
+      ],
+      "scale": 0.0015876896268739475,
+      "offset": 9757696,
+      "nbytes": 196608
+    },
+    {
+      "name": "predictor.F0.2.conv2",
+      "type": "Conv1d",
+      "shape": [
+        256,
+        256,
+        3
+      ],
+      "scale": 0.0013248327914185411,
+      "offset": 9954304,
+      "nbytes": 196608
+    },
+    {
+      "name": "predictor.F0.2.norm1.fc",
+      "type": "Linear",
+      "shape": [
+        512,
+        128
+      ],
+      "scale": 0.0035433440696536088,
+      "offset": 10150912,
+      "nbytes": 65536
+    },
+    {
+      "name": "predictor.F0.2.norm2.fc",
+      "type": "Linear",
+      "shape": [
+        512,
+        128
+      ],
+      "scale": 0.003167284989920188,
+      "offset": 10216448,
+      "nbytes": 65536
+    },
+    {
+      "name": "predictor.N.0.conv1",
+      "type": "Conv1d",
+      "shape": [
+        512,
+        512,
+        3
+      ],
+      "scale": 0.0013215781196834534,
+      "offset": 10281984,
+      "nbytes": 786432
+    },
+    {
+      "name": "predictor.N.0.conv2",
+      "type": "Conv1d",
+      "shape": [
+        512,
+        512,
+        3
+      ],
+      "scale": 0.000949729673975096,
+      "offset": 11068416,
+      "nbytes": 786432
+    },
+    {
+      "name": "predictor.N.0.norm1.fc",
+      "type": "Linear",
+      "shape": [
+        1024,
+        128
+      ],
+      "scale": 0.005256927388859546,
+      "offset": 11854848,
+      "nbytes": 131072
+    },
+    {
+      "name": "predictor.N.0.norm2.fc",
+      "type": "Linear",
+      "shape": [
+        1024,
+        128
+      ],
+      "scale": 0.004155521787057711,
+      "offset": 11985920,
+      "nbytes": 131072
+    },
+    {
+      "name": "predictor.N.1.conv1",
+      "type": "Conv1d",
+      "shape": [
+        256,
+        512,
+        3
+      ],
+      "scale": 0.0010509279769236647,
+      "offset": 12116992,
+      "nbytes": 393216
+    },
+    {
+      "name": "predictor.N.1.conv2",
+      "type": "Conv1d",
+      "shape": [
+        256,
+        256,
+        3
+      ],
+      "scale": 0.0009630089552383723,
+      "offset": 12510208,
+      "nbytes": 196608
+    },
+    {
+      "name": "predictor.N.1.norm1.fc",
+      "type": "Linear",
+      "shape": [
+        1024,
+        128
+      ],
+      "scale": 0.004423437625404418,
+      "offset": 12706816,
+      "nbytes": 131072
+    },
+    {
+      "name": "predictor.N.1.norm2.fc",
+      "type": "Linear",
+      "shape": [
+        512,
+        128
+      ],
+      "scale": 0.0036906731410289374,
+      "offset": 12837888,
+      "nbytes": 65536
+    },
+    {
+      "name": "predictor.N.1.conv1x1",
+      "type": "Conv1d",
+      "shape": [
+        256,
+        512,
+        1
+      ],
+      "scale": 0.002583610495244424,
+      "offset": 12903424,
+      "nbytes": 131072
+    },
+    {
+      "name": "predictor.N.2.conv1",
+      "type": "Conv1d",
+      "shape": [
+        256,
+        256,
+        3
+      ],
+      "scale": 0.0009839249056155287,
+      "offset": 13034496,
+      "nbytes": 196608
+    },
+    {
+      "name": "predictor.N.2.conv2",
+      "type": "Conv1d",
+      "shape": [
+        256,
+        256,
+        3
+      ],
+      "scale": 0.001337314332564046,
+      "offset": 13231104,
+      "nbytes": 196608
+    },
+    {
+      "name": "predictor.N.2.norm1.fc",
+      "type": "Linear",
+      "shape": [
+        512,
+        128
+      ],
+      "scale": 0.003648074358467042,
+      "offset": 13427712,
+      "nbytes": 65536
+    },
+    {
+      "name": "predictor.N.2.norm2.fc",
+      "type": "Linear",
+      "shape": [
+        512,
+        128
+      ],
+      "scale": 0.0034788368255134644,
+      "offset": 13493248,
+      "nbytes": 65536
+    },
+    {
+      "name": "predictor.F0_proj",
+      "type": "Conv1d",
+      "shape": [
+        1,
+        256,
+        1
+      ],
+      "scale": 0.001252635726778526,
+      "offset": 13558784,
+      "nbytes": 256
+    },
+    {
+      "name": "predictor.N_proj",
+      "type": "Conv1d",
+      "shape": [
+        1,
+        256,
+        1
+      ],
+      "scale": 0.0005957899600502074,
+      "offset": 13559040,
+      "nbytes": 256
+    },
+    {
+      "name": "text_encoder.cnn.0.0",
+      "type": "Conv1d",
+      "shape": [
+        512,
+        512,
+        5
+      ],
+      "scale": 0.0006278901118931808,
+      "offset": 13559296,
+      "nbytes": 1310720
+    },
+    {
+      "name": "text_encoder.cnn.1.0",
+      "type": "Conv1d",
+      "shape": [
+        512,
+        512,
+        5
+      ],
+      "scale": 0.0004930550775190038,
+      "offset": 14870016,
+      "nbytes": 1310720
+    },
+    {
+      "name": "text_encoder.cnn.2.0",
+      "type": "Conv1d",
+      "shape": [
+        512,
+        512,
+        5
+      ],
+      "scale": 0.0005306925360612044,
+      "offset": 16180736,
+      "nbytes": 1310720
+    },
+    {
+      "name": "decoder.encode.conv1",
+      "type": "Conv1d",
+      "shape": [
+        1024,
+        514,
+        3
+      ],
+      "scale": 0.002833096295829833,
+      "offset": 17491456,
+      "nbytes": 1579008
+    },
+    {
+      "name": "decoder.encode.conv2",
+      "type": "Conv1d",
+      "shape": [
+        1024,
+        1024,
+        3
+      ],
+      "scale": 0.0011984892482832662,
+      "offset": 19070464,
+      "nbytes": 3145728
+    },
+    {
+      "name": "decoder.encode.norm1.fc",
+      "type": "Linear",
+      "shape": [
+        1028,
+        128
+      ],
+      "scale": 0.01714033592404343,
+      "offset": 22216192,
+      "nbytes": 131584
+    },
+    {
+      "name": "decoder.encode.norm2.fc",
+      "type": "Linear",
+      "shape": [
+        2048,
+        128
+      ],
+      "scale": 0.004587006850505438,
+      "offset": 22347776,
+      "nbytes": 262144
+    },
+    {
+      "name": "decoder.encode.conv1x1",
+      "type": "Conv1d",
+      "shape": [
+        1024,
+        514,
+        1
+      ],
+      "scale": 0.004464225036891427,
+      "offset": 22609920,
+      "nbytes": 526336
+    },
+    {
+      "name": "decoder.decode.0.conv1",
+      "type": "Conv1d",
+      "shape": [
+        1024,
+        1090,
+        3
+      ],
+      "scale": 0.0014123554070164838,
+      "offset": 23136256,
+      "nbytes": 3348480
+    },
+    {
+      "name": "decoder.decode.0.conv2",
+      "type": "Conv1d",
+      "shape": [
+        1024,
+        1024,
+        3
+      ],
+      "scale": 0.0007838715953151072,
+      "offset": 26484736,
+      "nbytes": 3145728
+    },
+    {
+      "name": "decoder.decode.0.norm1.fc",
+      "type": "Linear",
+      "shape": [
+        2180,
+        128
+      ],
+      "scale": 0.010104831748121367,
+      "offset": 29630464,
+      "nbytes": 279040
+    },
+    {
+      "name": "decoder.decode.0.norm2.fc",
+      "type": "Linear",
+      "shape": [
+        2048,
+        128
+      ],
+      "scale": 0.0046081054867721915,
+      "offset": 29909504,
+      "nbytes": 262144
+    },
+    {
+      "name": "decoder.decode.0.conv1x1",
+      "type": "Conv1d",
+      "shape": [
+        1024,
+        1090,
+        1
+      ],
+      "scale": 0.0007479720580296253,
+      "offset": 30171648,
+      "nbytes": 1116160
+    },
+    {
+      "name": "decoder.decode.1.conv1",
+      "type": "Conv1d",
+      "shape": [
+        1024,
+        1090,
+        3
+      ],
+      "scale": 0.000742452116463128,
+      "offset": 31287808,
+      "nbytes": 3348480
+    },
+    {
+      "name": "decoder.decode.1.conv2",
+      "type": "Conv1d",
+      "shape": [
+        1024,
+        1024,
+        3
+      ],
+      "scale": 0.0008525539218910097,
+      "offset": 34636288,
+      "nbytes": 3145728
+    },
+    {
+      "name": "decoder.decode.1.norm1.fc",
+      "type": "Linear",
+      "shape": [
+        2180,
+        128
+      ],
+      "scale": 0.005129982167341578,
+      "offset": 37782016,
+      "nbytes": 279040
+    },
+    {
+      "name": "decoder.decode.1.norm2.fc",
+      "type": "Linear",
+      "shape": [
+        2048,
+        128
+      ],
+      "scale": 0.00462911260409618,
+      "offset": 38061056,
+      "nbytes": 262144
+    },
+    {
+      "name": "decoder.decode.1.conv1x1",
+      "type": "Conv1d",
+      "shape": [
+        1024,
+        1090,
+        1
+      ],
+      "scale": 0.002425970993642732,
+      "offset": 38323200,
+      "nbytes": 1116160
+    },
+    {
+      "name": "decoder.decode.2.conv1",
+      "type": "Conv1d",
+      "shape": [
+        1024,
+        1090,
+        3
+      ],
+      "scale": 0.0009100498176935151,
+      "offset": 39439360,
+      "nbytes": 3348480
+    },
+    {
+      "name": "decoder.decode.2.conv2",
+      "type": "Conv1d",
+      "shape": [
+        1024,
+        1024,
+        3
+      ],
+      "scale": 0.0010818392038345337,
+      "offset": 42787840,
+      "nbytes": 3145728
+    },
+    {
+      "name": "decoder.decode.2.norm1.fc",
+      "type": "Linear",
+      "shape": [
+        2180,
+        128
+      ],
+      "scale": 0.00769940276784221,
+      "offset": 45933568,
+      "nbytes": 279040
+    },
+    {
+      "name": "decoder.decode.2.norm2.fc",
+      "type": "Linear",
+      "shape": [
+        2048,
+        128
+      ],
+      "scale": 0.005484591788194311,
+      "offset": 46212608,
+      "nbytes": 262144
+    },
+    {
+      "name": "decoder.decode.2.conv1x1",
+      "type": "Conv1d",
+      "shape": [
+        1024,
+        1090,
+        1
+      ],
+      "scale": 0.0022062368280305637,
+      "offset": 46474752,
+      "nbytes": 1116160
+    },
+    {
+      "name": "decoder.decode.3.conv1",
+      "type": "Conv1d",
+      "shape": [
+        512,
+        1090,
+        3
+      ],
+      "scale": 0.0016655347009343425,
+      "offset": 47590912,
+      "nbytes": 1674240
+    },
+    {
+      "name": "decoder.decode.3.conv2",
+      "type": "Conv1d",
+      "shape": [
+        512,
+        512,
+        3
+      ],
+      "scale": 0.0053558814244007505,
+      "offset": 49265152,
+      "nbytes": 786432
+    },
+    {
+      "name": "decoder.decode.3.norm1.fc",
+      "type": "Linear",
+      "shape": [
+        2180,
+        128
+      ],
+      "scale": 0.0046877335375688205,
+      "offset": 50051584,
+      "nbytes": 279040
+    },
+    {
+      "name": "decoder.decode.3.norm2.fc",
+      "type": "Linear",
+      "shape": [
+        1024,
+        128
+      ],
+      "scale": 0.00781361418446218,
+      "offset": 50330624,
+      "nbytes": 131072
+    },
+    {
+      "name": "decoder.decode.3.conv1x1",
+      "type": "Conv1d",
+      "shape": [
+        512,
+        1090,
+        1
+      ],
+      "scale": 0.0038050783900764043,
+      "offset": 50461696,
+      "nbytes": 558080
+    },
+    {
+      "name": "decoder.F0_conv",
+      "type": "Conv1d",
+      "shape": [
+        1,
+        1,
+        3
+      ],
+      "scale": 0.00041673590583125435,
+      "offset": 51019776,
+      "nbytes": 3
+    },
+    {
+      "name": "decoder.N_conv",
+      "type": "Conv1d",
+      "shape": [
+        1,
+        1,
+        3
+      ],
+      "scale": 0.004764068783737543,
+      "offset": 51019779,
+      "nbytes": 3
+    },
+    {
+      "name": "decoder.asr_res.0",
+      "type": "Conv1d",
+      "shape": [
+        64,
+        512,
+        1
+      ],
+      "scale": 0.003738962524519192,
+      "offset": 51019782,
+      "nbytes": 32768
+    },
+    {
+      "name": "decoder.generator.m_source.l_linear",
+      "type": "Linear",
+      "shape": [
+        1,
+        9
+      ],
+      "scale": 0.004312947509795662,
+      "offset": 51052550,
+      "nbytes": 9
+    },
+    {
+      "name": "decoder.generator.noise_convs.0",
+      "type": "Conv1d",
+      "shape": [
+        256,
+        22,
+        12
+      ],
+      "scale": 0.010097720491604543,
+      "offset": 51052559,
+      "nbytes": 67584
+    },
+    {
+      "name": "decoder.generator.noise_convs.1",
+      "type": "Conv1d",
+      "shape": [
+        128,
+        22,
+        1
+      ],
+      "scale": 0.003827431539850911,
+      "offset": 51120143,
+      "nbytes": 2816
+    },
+    {
+      "name": "decoder.generator.noise_res.0.convs1.0",
+      "type": "Conv1d",
+      "shape": [
+        256,
+        256,
+        7
+      ],
+      "scale": 0.0006603655500674811,
+      "offset": 51122959,
+      "nbytes": 458752
+    },
+    {
+      "name": "decoder.generator.noise_res.0.convs1.1",
+      "type": "Conv1d",
+      "shape": [
+        256,
+        256,
+        7
+      ],
+      "scale": 0.0012347519867063508,
+      "offset": 51581711,
+      "nbytes": 458752
+    },
+    {
+      "name": "decoder.generator.noise_res.0.convs1.2",
+      "type": "Conv1d",
+      "shape": [
+        256,
+        256,
+        7
+      ],
+      "scale": 0.0013755673733283217,
+      "offset": 52040463,
+      "nbytes": 458752
+    },
+    {
+      "name": "decoder.generator.noise_res.0.convs2.0",
+      "type": "Conv1d",
+      "shape": [
+        256,
+        256,
+        7
+      ],
+      "scale": 0.00033854986504306946,
+      "offset": 52499215,
+      "nbytes": 458752
+    },
+    {
+      "name": "decoder.generator.noise_res.0.convs2.1",
+      "type": "Conv1d",
+      "shape": [
+        256,
+        256,
+        7
+      ],
+      "scale": 0.000576829816412738,
+      "offset": 52957967,
+      "nbytes": 458752
+    },
+    {
+      "name": "decoder.generator.noise_res.0.convs2.2",
+      "type": "Conv1d",
+      "shape": [
+        256,
+        256,
+        7
+      ],
+      "scale": 0.0015024655447231504,
+      "offset": 53416719,
+      "nbytes": 458752
+    },
+    {
+      "name": "decoder.generator.noise_res.0.adain1.0.fc",
+      "type": "Linear",
+      "shape": [
+        512,
+        128
+      ],
+      "scale": 0.004174584948171781,
+      "offset": 53875471,
+      "nbytes": 65536
+    },
+    {
+      "name": "decoder.generator.noise_res.0.adain1.1.fc",
+      "type": "Linear",
+      "shape": [
+        512,
+        128
+      ],
+      "scale": 0.004520444419440322,
+      "offset": 53941007,
+      "nbytes": 65536
+    },
+    {
+      "name": "decoder.generator.noise_res.0.adain1.2.fc",
+      "type": "Linear",
+      "shape": [
+        512,
+        128
+      ],
+      "scale": 0.003783257458153672,
+      "offset": 54006543,
+      "nbytes": 65536
+    },
+    {
+      "name": "decoder.generator.noise_res.0.adain2.0.fc",
+      "type": "Linear",
+      "shape": [
+        512,
+        128
+      ],
+      "scale": 0.002852594993245883,
+      "offset": 54072079,
+      "nbytes": 65536
+    },
+    {
+      "name": "decoder.generator.noise_res.0.adain2.1.fc",
+      "type": "Linear",
+      "shape": [
+        512,
+        128
+      ],
+      "scale": 0.0030617566089930497,
+      "offset": 54137615,
+      "nbytes": 65536
+    },
+    {
+      "name": "decoder.generator.noise_res.0.adain2.2.fc",
+      "type": "Linear",
+      "shape": [
+        512,
+        128
+      ],
+      "scale": 0.003127992857159592,
+      "offset": 54203151,
+      "nbytes": 65536
+    },
+    {
+      "name": "decoder.generator.noise_res.1.convs1.0",
+      "type": "Conv1d",
+      "shape": [
+        128,
+        128,
+        11
+      ],
+      "scale": 0.0011066560904810748,
+      "offset": 54268687,
+      "nbytes": 180224
+    },
+    {
+      "name": "decoder.generator.noise_res.1.convs1.1",
+      "type": "Conv1d",
+      "shape": [
+        128,
+        128,
+        11
+      ],
+      "scale": 0.0008697351954114719,
+      "offset": 54448911,
+      "nbytes": 180224
+    },
+    {
+      "name": "decoder.generator.noise_res.1.convs1.2",
+      "type": "Conv1d",
+      "shape": [
+        128,
+        128,
+        11
+      ],
+      "scale": 0.0008094574757448331,
+      "offset": 54629135,
+      "nbytes": 180224
+    },
+    {
+      "name": "decoder.generator.noise_res.1.convs2.0",
+      "type": "Conv1d",
+      "shape": [
+        128,
+        128,
+        11
+      ],
+      "scale": 0.0004253288598980491,
+      "offset": 54809359,
+      "nbytes": 180224
+    },
+    {
+      "name": "decoder.generator.noise_res.1.convs2.1",
+      "type": "Conv1d",
+      "shape": [
+        128,
+        128,
+        11
+      ],
+      "scale": 0.00029716728709814114,
+      "offset": 54989583,
+      "nbytes": 180224
+    },
+    {
+      "name": "decoder.generator.noise_res.1.convs2.2",
+      "type": "Conv1d",
+      "shape": [
+        128,
+        128,
+        11
+      ],
+      "scale": 0.0004353366909533974,
+      "offset": 55169807,
+      "nbytes": 180224
+    },
+    {
+      "name": "decoder.generator.noise_res.1.adain1.0.fc",
+      "type": "Linear",
+      "shape": [
+        256,
+        128
+      ],
+      "scale": 0.004243560194030521,
+      "offset": 55350031,
+      "nbytes": 32768
+    },
+    {
+      "name": "decoder.generator.noise_res.1.adain1.1.fc",
+      "type": "Linear",
+      "shape": [
+        256,
+        128
+      ],
+      "scale": 0.0035073083686077687,
+      "offset": 55382799,
+      "nbytes": 32768
+    },
+    {
+      "name": "decoder.generator.noise_res.1.adain1.2.fc",
+      "type": "Linear",
+      "shape": [
+        256,
+        128
+      ],
+      "scale": 0.004032956802938867,
+      "offset": 55415567,
+      "nbytes": 32768
+    },
+    {
+      "name": "decoder.generator.noise_res.1.adain2.0.fc",
+      "type": "Linear",
+      "shape": [
+        256,
+        128
+      ],
+      "scale": 0.0019949057440119466,
+      "offset": 55448335,
+      "nbytes": 32768
+    },
+    {
+      "name": "decoder.generator.noise_res.1.adain2.1.fc",
+      "type": "Linear",
+      "shape": [
+        256,
+        128
+      ],
+      "scale": 0.001969127908466369,
+      "offset": 55481103,
+      "nbytes": 32768
+    },
+    {
+      "name": "decoder.generator.noise_res.1.adain2.2.fc",
+      "type": "Linear",
+      "shape": [
+        256,
+        128
+      ],
+      "scale": 0.002471542499196811,
+      "offset": 55513871,
+      "nbytes": 32768
+    },
+    {
+      "name": "decoder.generator.resblocks.0.convs1.0",
+      "type": "Conv1d",
+      "shape": [
+        256,
+        256,
+        3
+      ],
+      "scale": 0.0009963535887049877,
+      "offset": 55546639,
+      "nbytes": 196608
+    },
+    {
+      "name": "decoder.generator.resblocks.0.convs1.1",
+      "type": "Conv1d",
+      "shape": [
+        256,
+        256,
+        3
+      ],
+      "scale": 0.0012636460422530888,
+      "offset": 55743247,
+      "nbytes": 196608
+    },
+    {
+      "name": "decoder.generator.resblocks.0.convs1.2",
+      "type": "Conv1d",
+      "shape": [
+        256,
+        256,
+        3
+      ],
+      "scale": 0.0013077450314844688,
+      "offset": 55939855,
+      "nbytes": 196608
+    },
+    {
+      "name": "decoder.generator.resblocks.0.convs2.0",
+      "type": "Conv1d",
+      "shape": [
+        256,
+        256,
+        3
+      ],
+      "scale": 0.0013290662465133066,
+      "offset": 56136463,
+      "nbytes": 196608
+    },
+    {
+      "name": "decoder.generator.resblocks.0.convs2.1",
+      "type": "Conv1d",
+      "shape": [
+        256,
+        256,
+        3
+      ],
+      "scale": 0.0014105066070406456,
+      "offset": 56333071,
+      "nbytes": 196608
+    },
+    {
+      "name": "decoder.generator.resblocks.0.convs2.2",
+      "type": "Conv1d",
+      "shape": [
+        256,
+        256,
+        3
+      ],
+      "scale": 0.002092982605686338,
+      "offset": 56529679,
+      "nbytes": 196608
+    },
+    {
+      "name": "decoder.generator.resblocks.0.adain1.0.fc",
+      "type": "Linear",
+      "shape": [
+        512,
+        128
+      ],
+      "scale": 0.0039017273215797,
+      "offset": 56726287,
+      "nbytes": 65536
+    },
+    {
+      "name": "decoder.generator.resblocks.0.adain1.1.fc",
+      "type": "Linear",
+      "shape": [
+        512,
+        128
+      ],
+      "scale": 0.004966195174089567,
+      "offset": 56791823,
+      "nbytes": 65536
+    },
+    {
+      "name": "decoder.generator.resblocks.0.adain1.2.fc",
+      "type": "Linear",
+      "shape": [
+        512,
+        128
+      ],
+      "scale": 0.0046725925498121365,
+      "offset": 56857359,
+      "nbytes": 65536
+    },
+    {
+      "name": "decoder.generator.resblocks.0.adain2.0.fc",
+      "type": "Linear",
+      "shape": [
+        512,
+        128
+      ],
+      "scale": 0.005338501742505651,
+      "offset": 56922895,
+      "nbytes": 65536
+    },
+    {
+      "name": "decoder.generator.resblocks.0.adain2.1.fc",
+      "type": "Linear",
+      "shape": [
+        512,
+        128
+      ],
+      "scale": 0.004534644404734213,
+      "offset": 56988431,
+      "nbytes": 65536
+    },
+    {
+      "name": "decoder.generator.resblocks.0.adain2.2.fc",
+      "type": "Linear",
+      "shape": [
+        512,
+        128
+      ],
+      "scale": 0.0051023824008431026,
+      "offset": 57053967,
+      "nbytes": 65536
+    },
+    {
+      "name": "decoder.generator.resblocks.1.convs1.0",
+      "type": "Conv1d",
+      "shape": [
+        256,
+        256,
+        7
+      ],
+      "scale": 0.0013550847299455657,
+      "offset": 57119503,
+      "nbytes": 458752
+    },
+    {
+      "name": "decoder.generator.resblocks.1.convs1.1",
+      "type": "Conv1d",
+      "shape": [
+        256,
+        256,
+        7
+      ],
+      "scale": 0.001145068937399256,
+      "offset": 57578255,
+      "nbytes": 458752
+    },
+    {
+      "name": "decoder.generator.resblocks.1.convs1.2",
+      "type": "Conv1d",
+      "shape": [
+        256,
+        256,
+        7
+      ],
+      "scale": 0.0013039369048096063,
+      "offset": 58037007,
+      "nbytes": 458752
+    },
+    {
+      "name": "decoder.generator.resblocks.1.convs2.0",
+      "type": "Conv1d",
+      "shape": [
+        256,
+        256,
+        7
+      ],
+      "scale": 0.001606456055415897,
+      "offset": 58495759,
+      "nbytes": 458752
+    },
+    {
+      "name": "decoder.generator.resblocks.1.convs2.1",
+      "type": "Conv1d",
+      "shape": [
+        256,
+        256,
+        7
+      ],
+      "scale": 0.0018313928382603201,
+      "offset": 58954511,
+      "nbytes": 458752
+    },
+    {
+      "name": "decoder.generator.resblocks.1.convs2.2",
+      "type": "Conv1d",
+      "shape": [
+        256,
+        256,
+        7
+      ],
+      "scale": 0.0028913401243254896,
+      "offset": 59413263,
+      "nbytes": 458752
+    },
+    {
+      "name": "decoder.generator.resblocks.1.adain1.0.fc",
+      "type": "Linear",
+      "shape": [
+        512,
+        128
+      ],
+      "scale": 0.004190211220989077,
+      "offset": 59872015,
+      "nbytes": 65536
+    },
+    {
+      "name": "decoder.generator.resblocks.1.adain1.1.fc",
+      "type": "Linear",
+      "shape": [
+        512,
+        128
+      ],
+      "scale": 0.004398920404629444,
+      "offset": 59937551,
+      "nbytes": 65536
+    },
+    {
+      "name": "decoder.generator.resblocks.1.adain1.2.fc",
+      "type": "Linear",
+      "shape": [
+        512,
+        128
+      ],
+      "scale": 0.0040317140226289044,
+      "offset": 60003087,
+      "nbytes": 65536
+    },
+    {
+      "name": "decoder.generator.resblocks.1.adain2.0.fc",
+      "type": "Linear",
+      "shape": [
+        512,
+        128
+      ],
+      "scale": 0.004385823809255765,
+      "offset": 60068623,
+      "nbytes": 65536
+    },
+    {
+      "name": "decoder.generator.resblocks.1.adain2.1.fc",
+      "type": "Linear",
+      "shape": [
+        512,
+        128
+      ],
+      "scale": 0.004204157769210695,
+      "offset": 60134159,
+      "nbytes": 65536
+    },
+    {
+      "name": "decoder.generator.resblocks.1.adain2.2.fc",
+      "type": "Linear",
+      "shape": [
+        512,
+        128
+      ],
+      "scale": 0.005741980601483443,
+      "offset": 60199695,
+      "nbytes": 65536
+    },
+    {
+      "name": "decoder.generator.resblocks.2.convs1.0",
+      "type": "Conv1d",
+      "shape": [
+        256,
+        256,
+        11
+      ],
+      "scale": 0.0015235375466309195,
+      "offset": 60265231,
+      "nbytes": 720896
+    },
+    {
+      "name": "decoder.generator.resblocks.2.convs1.1",
+      "type": "Conv1d",
+      "shape": [
+        256,
+        256,
+        11
+      ],
+      "scale": 0.0009675886569999334,
+      "offset": 60986127,
+      "nbytes": 720896
+    },
+    {
+      "name": "decoder.generator.resblocks.2.convs1.2",
+      "type": "Conv1d",
+      "shape": [
+        256,
+        256,
+        11
+      ],
+      "scale": 0.002153941730814656,
+      "offset": 61707023,
+      "nbytes": 720896
+    },
+    {
+      "name": "decoder.generator.resblocks.2.convs2.0",
+      "type": "Conv1d",
+      "shape": [
+        256,
+        256,
+        11
+      ],
+      "scale": 0.0011083215005754485,
+      "offset": 62427919,
+      "nbytes": 720896
+    },
+    {
+      "name": "decoder.generator.resblocks.2.convs2.1",
+      "type": "Conv1d",
+      "shape": [
+        256,
+        256,
+        11
+      ],
+      "scale": 0.002384366012933686,
+      "offset": 63148815,
+      "nbytes": 720896
+    },
+    {
+      "name": "decoder.generator.resblocks.2.convs2.2",
+      "type": "Conv1d",
+      "shape": [
+        256,
+        256,
+        11
+      ],
+      "scale": 0.0022756776471776286,
+      "offset": 63869711,
+      "nbytes": 720896
+    },
+    {
+      "name": "decoder.generator.resblocks.2.adain1.0.fc",
+      "type": "Linear",
+      "shape": [
+        512,
+        128
+      ],
+      "scale": 0.004955950215106874,
+      "offset": 64590607,
+      "nbytes": 65536
+    },
+    {
+      "name": "decoder.generator.resblocks.2.adain1.1.fc",
+      "type": "Linear",
+      "shape": [
+        512,
+        128
+      ],
+      "scale": 0.0049872938103563205,
+      "offset": 64656143,
+      "nbytes": 65536
+    },
+    {
+      "name": "decoder.generator.resblocks.2.adain1.2.fc",
+      "type": "Linear",
+      "shape": [
+        512,
+        128
+      ],
+      "scale": 0.0038270154806572623,
+      "offset": 64721679,
+      "nbytes": 65536
+    },
+    {
+      "name": "decoder.generator.resblocks.2.adain2.0.fc",
+      "type": "Linear",
+      "shape": [
+        512,
+        128
+      ],
+      "scale": 0.004861158648813803,
+      "offset": 64787215,
+      "nbytes": 65536
+    },
+    {
+      "name": "decoder.generator.resblocks.2.adain2.1.fc",
+      "type": "Linear",
+      "shape": [
+        512,
+        128
+      ],
+      "scale": 0.003996330922044169,
+      "offset": 64852751,
+      "nbytes": 65536
+    },
+    {
+      "name": "decoder.generator.resblocks.2.adain2.2.fc",
+      "type": "Linear",
+      "shape": [
+        512,
+        128
+      ],
+      "scale": 0.005662411216675766,
+      "offset": 64918287,
+      "nbytes": 65536
+    },
+    {
+      "name": "decoder.generator.resblocks.3.convs1.0",
+      "type": "Conv1d",
+      "shape": [
+        128,
+        128,
+        3
+      ],
+      "scale": 0.002910801744836522,
+      "offset": 64983823,
+      "nbytes": 49152
+    },
+    {
+      "name": "decoder.generator.resblocks.3.convs1.1",
+      "type": "Conv1d",
+      "shape": [
+        128,
+        128,
+        3
+      ],
+      "scale": 0.0016847481643121073,
+      "offset": 65032975,
+      "nbytes": 49152
+    },
+    {
+      "name": "decoder.generator.resblocks.3.convs1.2",
+      "type": "Conv1d",
+      "shape": [
+        128,
+        128,
+        3
+      ],
+      "scale": 0.002897347756258146,
+      "offset": 65082127,
+      "nbytes": 49152
+    },
+    {
+      "name": "decoder.generator.resblocks.3.convs2.0",
+      "type": "Conv1d",
+      "shape": [
+        128,
+        128,
+        3
+      ],
+      "scale": 0.002165815726978572,
+      "offset": 65131279,
+      "nbytes": 49152
+    },
+    {
+      "name": "decoder.generator.resblocks.3.convs2.1",
+      "type": "Conv1d",
+      "shape": [
+        128,
+        128,
+        3
+      ],
+      "scale": 0.004695686299031175,
+      "offset": 65180431,
+      "nbytes": 49152
+    },
+    {
+      "name": "decoder.generator.resblocks.3.convs2.2",
+      "type": "Conv1d",
+      "shape": [
+        128,
+        128,
+        3
+      ],
+      "scale": 0.007958284513218197,
+      "offset": 65229583,
+      "nbytes": 49152
+    },
+    {
+      "name": "decoder.generator.resblocks.3.adain1.0.fc",
+      "type": "Linear",
+      "shape": [
+        256,
+        128
+      ],
+      "scale": 0.00440463306396965,
+      "offset": 65278735,
+      "nbytes": 32768
+    },
+    {
+      "name": "decoder.generator.resblocks.3.adain1.1.fc",
+      "type": "Linear",
+      "shape": [
+        256,
+        128
+      ],
+      "scale": 0.0045128122089416025,
+      "offset": 65311503,
+      "nbytes": 32768
+    },
+    {
+      "name": "decoder.generator.resblocks.3.adain1.2.fc",
+      "type": "Linear",
+      "shape": [
+        256,
+        128
+      ],
+      "scale": 0.004458184317341001,
+      "offset": 65344271,
+      "nbytes": 32768
+    },
+    {
+      "name": "decoder.generator.resblocks.3.adain2.0.fc",
+      "type": "Linear",
+      "shape": [
+        256,
+        128
+      ],
+      "scale": 0.0023644533682995895,
+      "offset": 65377039,
+      "nbytes": 32768
+    },
+    {
+      "name": "decoder.generator.resblocks.3.adain2.1.fc",
+      "type": "Linear",
+      "shape": [
+        256,
+        128
+      ],
+      "scale": 0.0036800407518552043,
+      "offset": 65409807,
+      "nbytes": 32768
+    },
+    {
+      "name": "decoder.generator.resblocks.3.adain2.2.fc",
+      "type": "Linear",
+      "shape": [
+        256,
+        128
+      ],
+      "scale": 0.004762232772947296,
+      "offset": 65442575,
+      "nbytes": 32768
+    },
+    {
+      "name": "decoder.generator.resblocks.4.convs1.0",
+      "type": "Conv1d",
+      "shape": [
+        128,
+        128,
+        7
+      ],
+      "scale": 0.0009903343409065186,
+      "offset": 65475343,
+      "nbytes": 114688
+    },
+    {
+      "name": "decoder.generator.resblocks.4.convs1.1",
+      "type": "Conv1d",
+      "shape": [
+        128,
+        128,
+        7
+      ],
+      "scale": 0.0009856586615870318,
+      "offset": 65590031,
+      "nbytes": 114688
+    },
+    {
+      "name": "decoder.generator.resblocks.4.convs1.2",
+      "type": "Conv1d",
+      "shape": [
+        128,
+        128,
+        7
+      ],
+      "scale": 0.0026808263748649536,
+      "offset": 65704719,
+      "nbytes": 114688
+    },
+    {
+      "name": "decoder.generator.resblocks.4.convs2.0",
+      "type": "Conv1d",
+      "shape": [
+        128,
+        128,
+        7
+      ],
+      "scale": 0.002287538267496064,
+      "offset": 65819407,
+      "nbytes": 114688
+    },
+    {
+      "name": "decoder.generator.resblocks.4.convs2.1",
+      "type": "Conv1d",
+      "shape": [
+        128,
+        128,
+        7
+      ],
+      "scale": 0.0053244594513900635,
+      "offset": 65934095,
+      "nbytes": 114688
+    },
+    {
+      "name": "decoder.generator.resblocks.4.convs2.2",
+      "type": "Conv1d",
+      "shape": [
+        128,
+        128,
+        7
+      ],
+      "scale": 0.005245748467332735,
+      "offset": 66048783,
+      "nbytes": 114688
+    },
+    {
+      "name": "decoder.generator.resblocks.4.adain1.0.fc",
+      "type": "Linear",
+      "shape": [
+        256,
+        128
+      ],
+      "scale": 0.003753631368396789,
+      "offset": 66163471,
+      "nbytes": 32768
+    },
+    {
+      "name": "decoder.generator.resblocks.4.adain1.1.fc",
+      "type": "Linear",
+      "shape": [
+        256,
+        128
+      ],
+      "scale": 0.0035343953943628025,
+      "offset": 66196239,
+      "nbytes": 32768
+    },
+    {
+      "name": "decoder.generator.resblocks.4.adain1.2.fc",
+      "type": "Linear",
+      "shape": [
+        256,
+        128
+      ],
+      "scale": 0.004790326741736705,
+      "offset": 66229007,
+      "nbytes": 32768
+    },
+    {
+      "name": "decoder.generator.resblocks.4.adain2.0.fc",
+      "type": "Linear",
+      "shape": [
+        256,
+        128
+      ],
+      "scale": 0.0025557056656033976,
+      "offset": 66261775,
+      "nbytes": 32768
+    },
+    {
+      "name": "decoder.generator.resblocks.4.adain2.1.fc",
+      "type": "Linear",
+      "shape": [
+        256,
+        128
+      ],
+      "scale": 0.003573738918529721,
+      "offset": 66294543,
+      "nbytes": 32768
+    },
+    {
+      "name": "decoder.generator.resblocks.4.adain2.2.fc",
+      "type": "Linear",
+      "shape": [
+        256,
+        128
+      ],
+      "scale": 0.007318694760480265,
+      "offset": 66327311,
+      "nbytes": 32768
+    },
+    {
+      "name": "decoder.generator.resblocks.5.convs1.0",
+      "type": "Conv1d",
+      "shape": [
+        128,
+        128,
+        11
+      ],
+      "scale": 0.0016227457232362642,
+      "offset": 66360079,
+      "nbytes": 180224
+    },
+    {
+      "name": "decoder.generator.resblocks.5.convs1.1",
+      "type": "Conv1d",
+      "shape": [
+        128,
+        128,
+        11
+      ],
+      "scale": 0.0017959686714833177,
+      "offset": 66540303,
+      "nbytes": 180224
+    },
+    {
+      "name": "decoder.generator.resblocks.5.convs1.2",
+      "type": "Conv1d",
+      "shape": [
+        128,
+        128,
+        11
+      ],
+      "scale": 0.0013425178884521245,
+      "offset": 66720527,
+      "nbytes": 180224
+    },
+    {
+      "name": "decoder.generator.resblocks.5.convs2.0",
+      "type": "Conv1d",
+      "shape": [
+        128,
+        128,
+        11
+      ],
+      "scale": 0.001554574318758146,
+      "offset": 66900751,
+      "nbytes": 180224
+    },
+    {
+      "name": "decoder.generator.resblocks.5.convs2.1",
+      "type": "Conv1d",
+      "shape": [
+        128,
+        128,
+        11
+      ],
+      "scale": 0.003811253102745597,
+      "offset": 67080975,
+      "nbytes": 180224
+    },
+    {
+      "name": "decoder.generator.resblocks.5.convs2.2",
+      "type": "Conv1d",
+      "shape": [
+        128,
+        128,
+        11
+      ],
+      "scale": 0.0032339053829823893,
+      "offset": 67261199,
+      "nbytes": 180224
+    },
+    {
+      "name": "decoder.generator.resblocks.5.adain1.0.fc",
+      "type": "Linear",
+      "shape": [
+        256,
+        128
+      ],
+      "scale": 0.004311755416900155,
+      "offset": 67441423,
+      "nbytes": 32768
+    },
+    {
+      "name": "decoder.generator.resblocks.5.adain1.1.fc",
+      "type": "Linear",
+      "shape": [
+        256,
+        128
+      ],
+      "scale": 0.004008083362278976,
+      "offset": 67474191,
+      "nbytes": 32768
+    },
+    {
+      "name": "decoder.generator.resblocks.5.adain1.2.fc",
+      "type": "Linear",
+      "shape": [
+        256,
+        128
+      ],
+      "scale": 0.0057017704633277235,
+      "offset": 67506959,
+      "nbytes": 32768
+    },
+    {
+      "name": "decoder.generator.resblocks.5.adain2.0.fc",
+      "type": "Linear",
+      "shape": [
+        256,
+        128
+      ],
+      "scale": 0.0026889905685514915,
+      "offset": 67539727,
+      "nbytes": 32768
+    },
+    {
+      "name": "decoder.generator.resblocks.5.adain2.1.fc",
+      "type": "Linear",
+      "shape": [
+        256,
+        128
+      ],
+      "scale": 0.0033110434145439327,
+      "offset": 67572495,
+      "nbytes": 32768
+    },
+    {
+      "name": "decoder.generator.resblocks.5.adain2.2.fc",
+      "type": "Linear",
+      "shape": [
+        256,
+        128
+      ],
+      "scale": 0.00431804863486703,
+      "offset": 67605263,
+      "nbytes": 32768
+    },
+    {
+      "name": "decoder.generator.conv_post",
+      "type": "Conv1d",
+      "shape": [
+        22,
+        128,
+        7
+      ],
+      "scale": 0.0013069706404303003,
+      "offset": 67638031,
+      "nbytes": 19712
+    }
+  ]
+}
